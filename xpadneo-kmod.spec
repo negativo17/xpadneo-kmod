@@ -7,8 +7,8 @@
 %global AkmodsBuildRequires akmod-xone, akmod-xpad-noone
 
 Name:           xpadneo-kmod
-Version:        0.10.5
-Release:        2%{?dist}
+Version:        0.10.6
+Release:        1%{?dist}
 Summary:        Advanced Linux Driver for Xbox One Wireless Gamepad
 License:        GPL-2.0-only
 URL:            https://atar-axis.github.io/xpadneo
@@ -53,6 +53,9 @@ done
 %{?akmod_install}
 
 %changelog
+* Fri Dec 25 2026 Simone Caronni <negativo17@gmail.com> - 0.10.6-1
+- Update to 0.10.6.
+
 * Thu Dec 24 2026 Simone Caronni <negativo17@gmail.com> - 0.10.5-2
 - Require akmod-xone and akmod-xpad-noone.
 
